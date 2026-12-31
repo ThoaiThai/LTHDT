@@ -1,0 +1,14 @@
+@startuml
+
+class Point{
+    - x : double
+    - y : double
+    + Point(x : 0, y : 0)
+    + Ponit(x : int, y : int)
+    + khoiGan(x : double, y : double) : void
+    + diChuyen(dx : double, dy : double) : void
+    + hienThi() : void
+}
+@enduml
+
+
